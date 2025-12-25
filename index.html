@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ethical Keystroke Logging Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Ethical Keystroke Logging Demonstration</h1>
+
+    <div id="consentBox">
+        <p class="warning">
+            ⚠ Educational use only. Keystrokes are captured only after consent
+            and only inside the demo input field.
+        </p>
+        <label>
+            <input type="checkbox" id="consentCheck">
+            I agree to participate in this demo.
+        </label>
+        <br><br>
+        <button onclick="enableDemo()">Start Demo</button>
+    </div>
+
+    <div id="demoBox" class="hidden">
+        <h2>Demo Input Area</h2>
+        <textarea id="demoInput" placeholder="Type demo text here..."></textarea>
+
+        <h3>Captured Keystrokes</h3>
+        <div id="logBox"></div>
+
+        <button onclick="clearLogs()">Clear Logs</button>
+    </div>
+
+    <div class="info">
+        <h2>Cybersecurity Awareness</h2>
+        <ul>
+            <li>Keyloggers can steal sensitive information</li>
+            <li>Always install trusted software</li>
+            <li>Use antivirus protection</li>
+            <li>Enable two-factor authentication</li>
+        </ul>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
